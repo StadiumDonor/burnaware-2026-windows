@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-19.7-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -17,15 +19,16 @@ Version 19.7 adds a DVD-Video menu generator, refreshes the burning SDK and impr
 
 ## Screenshots
 
-![BurnAware Professional with an Audio CD project open, showing the track list, lengths and the source files](screenshots/burnaware_2026_audio_cd.png)
+![BurnAware Professional with an Audio CD project open, showing the track list, lengths and the source files](screenshots/burnaware-2026-1.png)
 
-![BurnAware task menu listing Data Disc, Boot Disc, Span Disc and Copy Disc entries](screenshots/burnaware_2026_task_menu.png)
+![BurnAware task menu listing Data Disc, Boot Disc, Span Disc and Copy Disc entries](screenshots/burnaware-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Data, audio and video discs:** One task per disc type: data discs with multisession support, Audio CDs with CD-Text, and Video DVD or Blu-ray video projects.
 - **ISO images:** Build an image from files and folders, burn an existing ISO or BIN file back to disc, or extract the contents of an image to disk without burning anything.
@@ -38,7 +41,14 @@ Version 19.7 adds a DVD-Video menu generator, refreshes the burning SDK and impr
 - **Console burner and Multiburn:** Professional builds add a command line burner for scheduled jobs and Multiburn, which writes the same image to several recorders at once.
 - **High-DPI interface:** The interface scales on high-DPI monitors, ships in multiple languages, and works with Unicode file names.
 
-## How it works
+## What's new in 19.7
+
+- **Data, audio and video discs**
+- **ISO images**
+- **Bootable media**
+- **Disc spanning**
+
+## How to install
 
 1. Download the installer behind the button above and run it. Pick the Free, Premium or Professional edition; the Free edition needs no key.
 2. Start BurnAware. The task screen lists the jobs: Data Disc, Audio CD, Video DVD, ISO Image, Boot Disc, Copy Disc, Span Disc and the utility tasks.
@@ -118,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: burnaware 2026 · burnaware 2026 free download · burnaware 2026 full version · burnaware 2026 offline installer · burnaware 2026 windows 11 · burnaware 2026 windows 10 · burnaware 2026 setup · burnaware 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
