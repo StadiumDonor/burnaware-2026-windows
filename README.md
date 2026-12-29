@@ -29,7 +29,6 @@ Version 19.7 adds a DVD-Video menu generator, refreshes the burning SDK and impr
 
 ## Features
 
-
 - **Data, audio and video discs:** One task per disc type: data discs with multisession support, Audio CDs with CD-Text, and Video DVD or Blu-ray video projects.
 - **ISO images:** Build an image from files and folders, burn an existing ISO or BIN file back to disc, or extract the contents of an image to disk without burning anything.
 - **Bootable media:** The Boot Disc task writes a bootable CD or DVD from an image or from the current disc, with the emulation type selectable.
@@ -128,9 +127,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: burnaware 2026 · burnaware 2026 free download · burnaware 2026 full version · burnaware 2026 offline installer · burnaware 2026 windows 11 · burnaware 2026 windows 10 · burnaware 2026 setup · burnaware 2026 x64*
 
 ## Credits
 
