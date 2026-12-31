@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 BurnAware 2026 is the current Windows release of the Burnaware disc burning suite, version 19.7, published on 3 December 2026. It covers the everyday optical jobs in one window: data, audio and video discs, ISO images, bootable media, multisession discs, disc spanning, and copying or verifying a disc that is already burned. Media support reaches CD, DVD, Blu-ray, double layer, M-Disc and BDXL at 100 GB.
@@ -24,7 +24,7 @@ Version 19.7 adds a DVD-Video menu generator, refreshes the burning SDK and impr
 ![BurnAware task menu listing Data Disc, Boot Disc, Span Disc and Copy Disc entries](screenshots/burnaware-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -125,7 +125,7 @@ No. Burning, image creation, copying and verification all work offline; the netw
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_burnaware-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
